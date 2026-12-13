@@ -9,3 +9,11 @@ automatically in the "Infrastructure Screenshots" section of the portfolio:
 
 PNG or JPG both work if you change the extension in index.html.
 Blur or crop any public IPs, tokens, hostnames or credentials first.
+
+## InvoiceHub (featured project)
+
+- `invoicehub-dashboard.png` – large image: main dashboard / invoice list
+- `invoicehub-invoice.png`   – small image: invoice creation or customer screen
+- `invoicehub-mobile.png`    – small image: the installed PWA on a phone
+
+Use demo data only; hide real customer names, amounts and emails.

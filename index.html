@@ -205,6 +205,44 @@
     <p class="section-lede">Six builds across the stack: embedded, web, IoT, full-stack, and infrastructure.</p>
 
     <div class="project-grid">
+      <article class="project-card project-featured" id="invoicehub" data-accent="cyan">
+        <div class="featured-media">
+          <div class="browser-frame">
+            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><em>invoice.devhub-lab.com</em></div>
+            <a class="screenshot-frame" href="screenshots/invoicehub-dashboard.png" target="_blank" rel="noopener">
+              <img src="screenshots/invoicehub-dashboard.png" alt="InvoiceHub dashboard showing invoices, customers and expenses" loading="lazy">
+              <span class="screenshot-empty"><span class="screenshot-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="screenshot-soon">Screenshot coming soon</span></span>
+            </a>
+          </div>
+          <div class="featured-thumbs">
+            <a class="screenshot-frame" href="screenshots/invoicehub-invoice.png" target="_blank" rel="noopener">
+              <img src="screenshots/invoicehub-invoice.png" alt="InvoiceHub invoice creation screen" loading="lazy">
+              <span class="screenshot-empty"><span class="screenshot-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="screenshot-soon">Screenshot coming soon</span></span>
+            </a>
+            <a class="screenshot-frame" href="screenshots/invoicehub-mobile.png" target="_blank" rel="noopener">
+              <img src="screenshots/invoicehub-mobile.png" alt="InvoiceHub installed as a Progressive Web App on a phone" loading="lazy">
+              <span class="screenshot-empty"><span class="screenshot-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="screenshot-soon">Screenshot coming soon</span></span>
+            </a>
+          </div>
+        </div>
+        <div class="featured-body">
+          <div class="project-top">
+            <span class="project-kicker"><span class="featured-flag">Featured</span> Freelance Project · Full-Stack Web · Live</span>
+            <h3>InvoiceHub — Business &amp; Invoice Management System</h3>
+          </div>
+          <p>InvoiceHub is a web-based business and invoice management application I built with Python and Flask. It helps a business run its day-to-day operations in one place: customer records, invoices, products and materials, and business expenses. It runs live on my own Proxmox home server and can be installed on a phone or desktop as a Progressive Web App.</p>
+          <ul class="chips small tech-badges"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Bulma CSS</li><li>HTMX</li><li>JavaScript</li><li>Docker &amp; Docker Compose</li><li>Gunicorn</li><li>Service Workers</li><li>Resend Email API</li></ul>
+          <div class="featured-cols">
+            <div><h4>Key features</h4><ul class="feature-list"><li>User registration and authentication</li><li>Password recovery by email</li><li>Company profile and business settings</li><li>Customer and client management</li><li>Invoice creation and management</li><li>Product and material management</li><li>Business expense and material-purchase tracking</li><li>Progressive Web App (PWA) installation support</li></ul></div>
+            <div><h4>My contributions</h4><ul class="feature-list"><li>Application architecture and backend development in Flask</li><li>Database design and integration with PostgreSQL and SQLAlchemy</li><li>Frontend implementation with Bulma CSS, HTMX and JavaScript</li><li>Authentication and password-recovery flow using the Resend Email API</li><li>PWA functionality with a web manifest and service workers</li><li>Deployment on my own Proxmox home server: a Gunicorn application container run with Docker Compose, plus a separate PostgreSQL database container</li></ul></div>
+          </div>
+          <div class="featured-actions">
+            <a href="https://invoice.devhub-lab.com" target="_blank" rel="noopener" class="btn btn-primary">View Live Project <span aria-hidden="true">↗</span></a>
+            <a href="#home-lab-details" class="btn btn-ghost">See how it's hosted <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </article>
+
       <article class="project-card" data-accent="copper">
         <div class="project-top">
           <span class="project-kicker">Final Year Project · Embedded</span>
@@ -246,17 +284,6 @@
         <p>A modern system for streamlining student records, courses, attendance, and academic performance — with dashboards, search and filtering, and user authentication behind an intuitive, responsive interface.</p>
         <ul class="chips small">
           <li>Flask</li><li>SQLAlchemy</li><li>HTML/CSS/JS</li><li>Bootstrap</li><li>SQLite/PostgreSQL</li><li>Authentication</li><li>Dashboards</li><li>Search &amp; Filtering</li>
-        </ul>
-      </article>
-
-      <article class="project-card" data-accent="copper">
-        <div class="project-top">
-          <span class="project-kicker">Freelance Project · Full-Stack Web</span>
-          <h3>Invoice Management System</h3>
-        </div>
-        <p>A system built to streamline the creation, management, tracking, and processing of business invoices, with a structured database for invoices, customer details, and transaction records.</p>
-        <ul class="chips small">
-          <li>Flask</li><li>Python</li><li>SQL</li><li>SQLite/PostgreSQL</li><li>REST APIs</li><li>HTML</li><li>CSS/bulma CSS</li><li>JavaScript/htmx</li>
         </ul>
       </article>
 
@@ -319,7 +346,7 @@
             <li>Created and managed four Linux containers for different infrastructure services.</li>
             <li>Configured a dedicated PostgreSQL database server.</li>
             <li>Set up a dedicated Docker server for containerised applications.</li>
-            <li>Hosted my Flask-based InvoiceHub application.</li>
+            <li>Hosted my Flask-based <a class="inline-link" href="#invoicehub">InvoiceHub</a> application.</li>
             <li>Configured networking and communication between containers.</li>
             <li>Managed server resources, storage and system services.</li>
             <li>Performed Linux administration and troubleshooting.</li>
