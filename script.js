@@ -34,3 +34,11 @@ if ('IntersectionObserver' in window) {
 } else {
   revealEls.forEach(el => el.classList.add('is-visible'));
 }
+
+// Screenshots: show the real image when the file exists, otherwise the placeholder
+document.querySelectorAll('.screenshot-frame').forEach(frame => {
+  const img = frame.querySelector('img');
+  const fail = () => frame.classList.add('is-empty');
+  if (img.complete && img.naturalWidth === 0) fail();
+  img.addEventListener('error', fail);
+});
