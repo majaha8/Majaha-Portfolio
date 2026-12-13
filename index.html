@@ -202,7 +202,7 @@
   <!-- PROJECTS -->
   <section id="projects" class="section wrap reveal">
     <h2 class="section-title"><span class="tag-index">04</span> Projects</h2>
-    <p class="section-lede">Four builds across the stack: embedded, web, IoT, and full-stack.</p>
+    <p class="section-lede">Six builds across the stack: embedded, web, IoT, full-stack, and infrastructure.</p>
 
     <div class="project-grid">
       <article class="project-card" data-accent="copper">
@@ -256,9 +256,105 @@
         </div>
         <p>A system built to streamline the creation, management, tracking, and processing of business invoices, with a structured database for invoices, customer details, and transaction records.</p>
         <ul class="chips small">
-          <li>Flask</li><li>Python</li><li>SQL</li><li>SQLite/PostgreSQL</li><li>REST APIs</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+          <li>Flask</li><li>Python</li><li>SQL</li><li>SQLite/PostgreSQL</li><li>REST APIs</li><li>HTML</li><li>CSS/bulma CSS</li><li>JavaScript/htmx</li>
         </ul>
       </article>
+
+      <article class="project-card" data-accent="copper">
+        <div class="project-top">
+          <span class="project-kicker">Personal Project · Infrastructure</span>
+          <h3>Personal Home Lab Infrastructure</h3>
+        </div>
+        <img src="home-lab-infrastructure.svg" alt="Diagram of a Proxmox VE host running four Linux containers: PostgreSQL, Docker and two service containers" loading="lazy" class="project-image">
+        <div class="project-body">
+          <p class="project-overview">Built and configured a personal home server using Proxmox VE to manage multiple Linux containers, each responsible for different infrastructure services — spanning virtualisation, networking, database, and containerised application hosting.</p>
+          <ul class="chips small tech-badges">
+            <li>Proxmox VE 9.2.2</li><li>Debian Linux 13</li><li>Docker Engine 29.10.1</li><li>Docker Compose 5.8.1</li><li>PostgreSQL 18.3</li><li>Linux LXC Containers</li><li>Linux Networking</li><li>Cloudflare</li>
+          </ul>
+          <a href="#home-lab-details" class="btn btn-ghost project-detail-link">View project details <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HOME LAB PROJECT DETAILS -->
+  <section id="home-lab-details" class="section project-details-section reveal">
+    <div class="wrap">
+      <div class="project-details">
+        <div class="details-header">
+          <div class="details-meta">
+            <span class="details-kicker">Personal Project · Infrastructure &amp; DevOps</span>
+            <h2>Personal Home Lab Infrastructure — Proxmox &amp; Docker</h2>
+          </div>
+          <a href="https://github.com/majaha8" target="_blank" rel="noopener" class="details-github">
+            <span aria-hidden="true">→</span> GitHub profile
+          </a>
+        </div>
+
+        <div class="details-grid">
+          <div class="details-overview">
+            <h3>Overview</h3>
+            <p>I built and configured a personal home server using <strong>Proxmox VE</strong> to manage multiple <strong>Linux containers</strong>, each responsible for different infrastructure services. This hands-on project covers server administration, virtualisation, networking, database management, and containerised application hosting — practical experience running real services on physical hardware.</p>
+          </div>
+
+          <div class="details-tech">
+            <h3>Technologies Used</h3>
+            <div class="tech-badges">
+              <span class="tech-badge">Proxmox VE 9.2.2</span>
+              <span class="tech-badge">Debian Linux 13</span>
+              <span class="tech-badge">Docker Engine 29.10.1</span>
+              <span class="tech-badge">Docker Compose 5.8.1</span>
+              <span class="tech-badge">PostgreSQL 18.3</span>
+              <span class="tech-badge">Linux LXC Containers</span>
+              <span class="tech-badge">Linux Networking</span>
+              <span class="tech-badge">Cloudflare</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="details-features">
+          <h3>Key Features &amp; Achievements</h3>
+          <ul class="feature-list">
+            <li>Installed and configured Proxmox VE on physical server hardware.</li>
+            <li>Created and managed four Linux containers for different infrastructure services.</li>
+            <li>Configured a dedicated PostgreSQL database server.</li>
+            <li>Set up a dedicated Docker server for containerised applications.</li>
+            <li>Hosted my Flask-based InvoiceHub application.</li>
+            <li>Configured networking and communication between containers.</li>
+            <li>Managed server resources, storage and system services.</li>
+            <li>Performed Linux administration and troubleshooting.</li>
+            <li>Explored remote access and Cloudflare Tunnel configuration.</li>
+          </ul>
+        </div>
+
+        <div class="details-screenshots">
+          <h3>Infrastructure Screenshots</h3>
+          <p class="screenshots-note">Captured from my own Proxmox dashboard, Docker environment and server configuration. Click an image to view it full size.</p>
+          <div class="screenshot-grid">
+            <figure class="screenshot">
+              <a class="screenshot-frame" href="screenshots/proxmox-dashboard.png" target="_blank" rel="noopener">
+                <img src="screenshots/proxmox-dashboard.png" alt="Proxmox VE dashboard showing the node and LXC containers" loading="lazy">
+                <span class="screenshot-empty"><span class="screenshot-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="screenshot-soon">Screenshot coming soon</span></span>
+              </a>
+              <figcaption><h4>Proxmox VE Dashboard</h4><p>Node status, storage and the LXC containers.</p></figcaption>
+            </figure>
+            <figure class="screenshot">
+              <a class="screenshot-frame" href="screenshots/docker-environment.png" target="_blank" rel="noopener">
+                <img src="screenshots/docker-environment.png" alt="Docker host showing running containers and Compose services" loading="lazy">
+                <span class="screenshot-empty"><span class="screenshot-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="screenshot-soon">Screenshot coming soon</span></span>
+              </a>
+              <figcaption><h4>Docker Environment</h4><p>Running containers and Docker Compose services.</p></figcaption>
+            </figure>
+            <figure class="screenshot">
+              <a class="screenshot-frame" href="screenshots/server-config.png" target="_blank" rel="noopener">
+                <img src="screenshots/server-config.png" alt="Server and network configuration for the home lab" loading="lazy">
+                <span class="screenshot-empty"><span class="screenshot-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="screenshot-soon">Screenshot coming soon</span></span>
+              </a>
+              <figcaption><h4>Server Configuration &amp; Networking</h4><p>Network bridge, container addressing and resources.</p></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 

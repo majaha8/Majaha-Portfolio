@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Diagram of a Proxmox VE host running four Linux LXC containers on a shared network bridge">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12161d"/><stop offset="1" stop-color="#0a0d11"/></linearGradient>
+  </defs>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <rect width="800" height="360" fill="url(#g)"/>
+  <g font-family="'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace">
+    <!-- host -->
+    <rect x="40" y="30" width="720" height="250" rx="14" fill="#12161d" stroke="#c9814b" stroke-width="1.5"/>
+    <circle cx="64" cy="54" r="4" fill="#4fd1c5"/>
+    <text x="78" y="58" fill="#e9ecef" font-size="14" font-weight="600">Proxmox VE 9.2.2</text>
+    <text x="760" y="58" text-anchor="end" fill="#8b96a5" font-size="12" dx="-20">Debian 13 · physical server</text>
+    <!-- containers -->
+    <g font-size="12">
+      <rect x="64" y="86" width="157" height="116" rx="9" fill="#181e27" stroke="#2f7d76"/>
+      <text x="80" y="110" fill="#4fd1c5" font-size="11">LXC · CT 01</text>
+      <text x="80" y="140" fill="#e9ecef" font-size="15" font-weight="600">PostgreSQL</text>
+      <text x="80" y="162" fill="#8b96a5">Database server</text>
+      <text x="80" y="182" fill="#8b96a5">PostgreSQL 18.3</text>
+
+      <rect x="236" y="86" width="157" height="116" rx="9" fill="#181e27" stroke="#2f7d76"/>
+      <text x="252" y="110" fill="#4fd1c5" font-size="11">LXC · CT 02</text>
+      <text x="252" y="140" fill="#e9ecef" font-size="15" font-weight="600">Docker host</text>
+      <text x="252" y="162" fill="#8b96a5">Engine 29.10.1</text>
+      <text x="252" y="182" fill="#8b96a5">Compose 5.8.1</text>
+
+      <rect x="408" y="86" width="157" height="116" rx="9" fill="#181e27" stroke="#8a5a35"/>
+      <text x="424" y="110" fill="#c9814b" font-size="11">LXC · CT 03</text>
+      <text x="424" y="140" fill="#e9ecef" font-size="15" font-weight="600">Service</text>
+      <text x="424" y="162" fill="#8b96a5">Infrastructure</text>
+      <text x="424" y="182" fill="#8b96a5">container</text>
+
+      <rect x="580" y="86" width="157" height="116" rx="9" fill="#181e27" stroke="#8a5a35"/>
+      <text x="596" y="110" fill="#c9814b" font-size="11">LXC · CT 04</text>
+      <text x="596" y="140" fill="#e9ecef" font-size="15" font-weight="600">Service</text>
+      <text x="596" y="162" fill="#8b96a5">Infrastructure</text>
+      <text x="596" y="182" fill="#8b96a5">container</text>
+    </g>
+    <!-- InvoiceHub tag on docker -->
+    <rect x="252" y="190" width="0" height="0"/>
+    <!-- bridge -->
+    <g stroke="#4fd1c5" stroke-opacity=".6" stroke-width="1.5">
+      <path d="M142 202V236M314 202V236M486 202V236M658 202V236"/>
+    </g>
+    <rect x="64" y="236" width="673" height="28" rx="6" fill="#0a0d11" stroke="#232b36"/>
+    <text x="400" y="255" text-anchor="middle" fill="#8b96a5" font-size="12">Linux bridge · container networking</text>
+    <!-- link to cloudflare -->
+    <path d="M400 280V306" stroke="#4fd1c5" stroke-opacity=".6" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <rect x="300" y="306" width="200" height="34" rx="17" fill="#12161d" stroke="#232b36"/>
+    <text x="400" y="328" text-anchor="middle" fill="#e9ecef" font-size="12">Cloudflare Tunnel · explored</text>
+  </g>
+</svg>
