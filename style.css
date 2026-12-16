@@ -501,14 +501,14 @@ h1{
   color: var(--muted-2);
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
-.browser-frame .screenshot-frame{ border: 0; border-radius: 0; aspect-ratio: 16 / 10; }
+.browser-frame .screenshot-frame{ border: 0; border-radius: 0; aspect-ratio: 1299 / 613; }
 .featured-thumbs{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
   margin-top: 12px;
 }
-.featured-thumbs .screenshot-frame{ aspect-ratio: 16 / 10; }
+.featured-thumbs .screenshot-frame{ aspect-ratio: 1299 / 613; }
 .featured-thumbs .screenshot-soon{ font-size: 10.5px; }
 .featured-thumbs .screenshot-icon{ width: 30px; height: 30px; }
 .featured-cols{
